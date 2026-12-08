@@ -9,7 +9,7 @@ export default function LandingIntroSection() {
       <div className="mx-auto max-w-[1400px] px-4 md:px-8">
         <div className="grid items-center gap-8 md:grid-cols-2 md:gap-10 lg:gap-16">
           <Reveal>
-            <div className="relative h-[240px] overflow-hidden rounded-xl bg-secondary shadow-lg md:h-[300px] 2xl:h-[220px]">
+            <div className="relative h-[240px] overflow-hidden rounded-xl bg-secondary shadow-lg md:h-[300px] 2xl:h-[260px]">
               <AppImage
                 src="/assets/images/solar-installation.png"
                 alt="Solar technicians installing rooftop solar panels"
@@ -34,7 +34,7 @@ export default function LandingIntroSection() {
             <h2 className="text-2xl font-extrabold text-primary md:text-[1.65rem]">
               Powering a Greener Future with Smart &amp; Sustainable Energy Solutions
             </h2>
-            <p className="mt-3 text-sm leading-relaxed text-foreground md:mt-4">
+            <p className="mt-3 text-sm leading-relaxed text-foreground md:mt-4 2xl:text-base 2xl:leading-[1.7]">
               Build a cleaner, greener, and more energy-efficient future with ASYS. For the past 9+
               years, we have been committed to delivering innovative and reliable renewable energy
               solutions that help businesses and communities embrace sustainability. From
