@@ -88,7 +88,7 @@ export default function HeroSection() {
   return (
     <section
       ref={sectionRef}
-      className="relative flex h-[40vh] min-h-[440px] max-h-[520px] items-center overflow-hidden bg-foreground md:min-h-[360px] md:max-h-[520px]"
+      className="relative flex h-[40vh] min-h-[440px] max-h-[520px] items-center overflow-hidden bg-foreground md:min-h-[360px] md:max-h-[520px] 2xl:h-[36vh] 2xl:min-h-[300px]"
     >
       <div ref={bgRef} className="absolute inset-0 will-change-transform">
         {HERO_SLIDES.map((item, index) => (
@@ -125,7 +125,7 @@ export default function HeroSection() {
 
       <div className="grain pointer-events-none absolute inset-0" />
 
-      <div className="relative z-10 mx-auto w-full max-w-[1400px] px-4 py-14 md:px-8">
+      <div className="relative z-10 mx-auto w-full max-w-[1400px] px-4 py-14 md:px-8 2xl:pb-6 2xl:pt-24">
         <div className="max-w-4xl">
           <h1 className="text-hero-xl font-extrabold text-primary-foreground">
             Sustainable solar

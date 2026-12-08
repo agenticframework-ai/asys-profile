@@ -5,11 +5,11 @@ import Reveal from '@/components/Reveal';
 
 export default function LandingIntroSection() {
   return (
-    <section className="surface-grid bg-background pb-8 pt-12 md:pb-10 md:pt-16">
+    <section className="surface-grid bg-background pb-8 pt-12 md:pb-10 md:pt-16 2xl:pb-6 2xl:pt-6">
       <div className="mx-auto max-w-[1400px] px-4 md:px-8">
         <div className="grid items-center gap-8 md:grid-cols-2 md:gap-10 lg:gap-16">
           <Reveal>
-            <div className="relative h-[240px] overflow-hidden rounded-xl bg-secondary shadow-lg md:h-[300px]">
+            <div className="relative h-[240px] overflow-hidden rounded-xl bg-secondary shadow-lg md:h-[300px] 2xl:h-[220px]">
               <AppImage
                 src="/assets/images/solar-installation.png"
                 alt="Solar technicians installing rooftop solar panels"

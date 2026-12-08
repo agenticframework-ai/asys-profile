@@ -17,7 +17,7 @@ const CLIENTS = [
 
 export default function CapabilitySection() {
   return (
-    <section className="relative z-10 bg-primary px-4 py-5 sm:h-[88px] sm:py-0 md:px-8">
+    <section className="relative z-10 bg-primary px-4 py-5 sm:h-[88px] sm:py-0 md:px-8 2xl:h-[72px]">
       <div className="relative mx-auto flex h-full max-w-[1400px] flex-col items-center sm:flex-row">
         <Reveal className="w-full sm:w-[62%] md:w-[68%]">
           <div className="client-marquee relative overflow-hidden" aria-label="ASYS customers">
@@ -49,7 +49,7 @@ export default function CapabilitySection() {
 
         <Reveal
           delay={100}
-          className="relative mt-5 w-full rounded-xl bg-gradient-to-br from-[#477ac4] to-[#172653] p-5 text-primary-foreground shadow-xl sm:absolute sm:right-0 sm:top-[-20px] sm:mt-0 sm:w-[235px] md:right-[4%] md:top-[-24px] md:w-[280px] md:p-6"
+          className="relative mt-5 w-full rounded-xl bg-gradient-to-br from-[#477ac4] to-[#172653] p-5 text-primary-foreground shadow-xl sm:absolute sm:right-0 sm:top-[-20px] sm:mt-0 sm:w-[235px] md:right-[4%] md:top-[-60px] md:w-[280px] md:p-6 2xl:top-[-114px]"
         >
           <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-white/10 text-accent">
             <Icon name="BoltIcon" size={20} />

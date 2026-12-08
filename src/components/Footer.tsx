@@ -14,24 +14,23 @@ const NAV_LINKS = [
 export default function Footer() {
   return (
     <footer className="border-t border-primary-foreground/10 bg-primary text-primary-foreground">
-      <div className="mx-auto max-w-[1400px] px-4 py-4 md:px-8 md:py-5">
-        <nav
-          aria-label="Footer"
-          className="flex flex-wrap items-center justify-center gap-x-5 gap-y-1"
-        >
-          {NAV_LINKS.map((link) => (
-            <Link
-              key={link.label}
-              href={link.href}
-              className="whitespace-nowrap py-1 text-sm font-semibold text-white/70 transition-colors hover:text-accent"
-            >
-              {link.label}
-            </Link>
-          ))}
-        </nav>
-
-        <div className="mt-3 flex flex-col gap-3 border-t border-primary-foreground/15 pt-3 text-sm text-white/65 md:flex-row md:items-center md:justify-between">
+      <div className="mx-auto max-w-[1400px] px-4 py-2 md:px-8 md:py-3 2xl:py-2">
+        <div className="flex flex-col items-center gap-3 border-t border-primary-foreground/15 pt-3 text-sm text-white/65 xl:flex-row xl:justify-between">
           <p>© 2026 ASYS Insta Power Pvt Ltd. All rights reserved.</p>
+          <nav
+            aria-label="Footer"
+            className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 xl:flex-nowrap"
+          >
+            {NAV_LINKS.map((link) => (
+              <Link
+                key={link.label}
+                href={link.href}
+                className="whitespace-nowrap py-1 text-sm font-semibold text-white/70 transition-colors hover:text-accent"
+              >
+                {link.label}
+              </Link>
+            ))}
+          </nav>
           <div className="flex items-center gap-4">
             <a
               href="mailto:asysippl@gmail.com"
