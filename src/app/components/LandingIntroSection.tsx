@@ -11,8 +11,8 @@ export default function LandingIntroSection() {
           <Reveal>
             <div className="relative h-[240px] overflow-hidden rounded-xl bg-secondary shadow-lg md:h-[300px]">
               <AppImage
-                src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=85"
-                alt="Site engineers coordinating work on a construction project"
+                src="/assets/images/solar-installation.png"
+                alt="Solar technicians installing rooftop solar panels"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover"
@@ -31,8 +31,7 @@ export default function LandingIntroSection() {
           </Reveal>
 
           <Reveal delay={100}>
-            <p className="font-mono-label text-[10px] text-solar md:text-xs">Home</p>
-            <h2 className="mt-2 text-2xl font-extrabold text-primary md:mt-3 md:text-[1.65rem]">
+            <h2 className="text-2xl font-extrabold text-primary md:text-[1.65rem]">
               Powering a Greener Future with Smart &amp; Sustainable Energy Solutions
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-foreground md:mt-4">

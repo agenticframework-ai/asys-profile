@@ -48,6 +48,9 @@
   h1, h2, h3, h4, h5, h6, p {
     margin: 0;
   }
+  p {
+    text-align: justify;
+  }
   :focus-visible {
     outline: 2px solid var(--ring);
     outline-offset: 3px;

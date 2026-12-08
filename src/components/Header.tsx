@@ -62,21 +62,6 @@ export default function Header() {
 
   return (
     <header className="fixed inset-x-0 top-0 z-50">
-      <div className="flex min-h-7 items-center justify-between gap-4 bg-[#0b1434] px-4 py-1 text-[10px] font-medium tracking-wide text-white/75 md:px-8">
-        <span className="hidden sm:inline">ASYS INSTA POWER PVT LTD</span>
-        <span className="sm:hidden">ASYS INSTA POWER</span>
-        <div className="flex items-center gap-3 md:gap-5">
-          <a className="transition-colors hover:text-white" href="mailto:asysippl@gmail.com">
-            asysippl@gmail.com
-          </a>
-          <a
-            className="hidden transition-colors hover:text-white md:inline"
-            href="mailto:prashant@asys.co.in"
-          >
-            prashant@asys.co.in
-          </a>
-        </div>
-      </div>
       <div
         className={`border-b border-white/10 transition-all duration-300 ${
           solidHeader ? 'bg-primary shadow-lg' : 'bg-primary/25 backdrop-blur-md'
@@ -90,20 +75,14 @@ export default function Header() {
             <Image
               src="https://asys-solar-renewable-energy-solutions.ai.studio/logo.svg"
               alt="ASYS Insta Power logo"
-              width={44}
-              height={44}
-              className="h-10 w-10 shrink-0"
+              width={56}
+              height={56}
+              className="h-14 w-14 shrink-0"
               unoptimized
             />
-            <span className="flex flex-col leading-none">
-              <span className="text-xl font-extrabold tracking-tight text-white">ASYS</span>
-              <span className="mt-1 text-[11px] font-medium text-white/70">
-                ASYS Insta Power Pvt Ltd
-              </span>
-            </span>
           </Link>
 
-          <div className="hidden items-center lg:flex">
+          <div className="hidden items-center xl:flex">
             {NAV_ITEMS.map((item) => (
               <div
                 key={item.label}
@@ -142,7 +121,7 @@ export default function Header() {
             ))}
           </div>
 
-          <div className="hidden items-center gap-3 lg:flex">
+          <div className="hidden items-center gap-3 xl:flex">
             <Link
               href="/projects"
               className="flex items-center gap-2 rounded-full border border-white/30 bg-white/5 px-4 py-2 text-sm font-semibold text-white transition-colors hover:border-white/60 hover:bg-white/10"
@@ -160,7 +139,7 @@ export default function Header() {
 
           <button
             type="button"
-            className="flex h-11 w-11 items-center justify-center rounded-lg border border-white/30 bg-white/5 text-white lg:hidden"
+            className="flex h-11 w-11 items-center justify-center rounded-lg border border-white/30 bg-white/5 text-white xl:hidden"
             aria-label={open ? 'Close menu' : 'Open menu'}
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
@@ -171,7 +150,7 @@ export default function Header() {
       </div>
 
       {open && (
-        <div className="fixed inset-0 top-[92px] z-40 overflow-y-auto bg-primary lg:hidden">
+        <div className="fixed inset-0 top-[85px] z-40 overflow-y-auto bg-primary xl:hidden">
           <div className="mx-auto flex max-w-xl flex-col gap-1 px-4 py-6">
             {NAV_ITEMS.map((item) => (
               <React.Fragment key={item.label}>
@@ -194,12 +173,6 @@ export default function Header() {
                 ))}
               </React.Fragment>
             ))}
-            <a href="mailto:asysippl@gmail.com" className="px-3 py-3 text-sm font-medium text-white/75">
-              asysippl@gmail.com
-            </a>
-            <a href="mailto:prashant@asys.co.in" className="px-3 py-3 text-sm font-medium text-white/75">
-              prashant@asys.co.in
-            </a>
             <Link
               href="/contact"
               onClick={() => setOpen(false)}

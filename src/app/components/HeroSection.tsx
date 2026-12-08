@@ -2,7 +2,6 @@
 
 import React, { useEffect, useRef, useState } from 'react';
 import AppImage from '@/components/ui/AppImage';
-import Icon from '@/components/ui/AppIcon';
 
 const HERO_SLIDES = [
   {
@@ -89,7 +88,7 @@ export default function HeroSection() {
   return (
     <section
       ref={sectionRef}
-      className="relative flex h-[40vh] min-h-[440px] max-h-[520px] items-end overflow-hidden bg-foreground md:min-h-[380px] md:max-h-[520px]"
+      className="relative flex h-[40vh] min-h-[440px] max-h-[520px] items-center overflow-hidden bg-foreground md:min-h-[360px] md:max-h-[520px]"
     >
       <div ref={bgRef} className="absolute inset-0 will-change-transform">
         {HERO_SLIDES.map((item, index) => (
@@ -126,7 +125,7 @@ export default function HeroSection() {
 
       <div className="grain pointer-events-none absolute inset-0" />
 
-      <div className="relative z-10 mx-auto w-full max-w-[1400px] px-4 pb-7 pt-24 md:px-8 md:pb-8 md:pt-28">
+      <div className="relative z-10 mx-auto w-full max-w-[1400px] px-4 py-14 md:px-8">
         <div className="max-w-4xl">
           <h1 className="text-hero-xl font-extrabold text-primary-foreground">
             Sustainable solar
@@ -140,21 +139,6 @@ export default function HeroSection() {
             battery electrical maintenance for the Oil and Gas sector.
           </p>
 
-          <div className="mt-5 flex flex-row flex-wrap gap-3">
-            <a
-              href="/contact"
-              className="inline-flex min-h-[40px] items-center justify-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-bold text-accent-foreground shadow-lg shadow-accent/25 transition-all hover:-translate-y-0.5 hover:shadow-xl"
-            >
-              Get a Quote
-              <Icon name="ArrowRightIcon" size={15} />
-            </a>
-            <a
-              href="/projects"
-              className="inline-flex min-h-[40px] items-center justify-center gap-2 rounded-full border border-primary-foreground/40 bg-primary/40 px-5 py-2.5 text-sm font-semibold text-primary-foreground backdrop-blur-sm transition-colors hover:bg-primary-foreground hover:text-primary"
-            >
-              Explore Project Portfolio
-            </a>
-          </div>
         </div>
       </div>
     </section>
