@@ -75,9 +75,9 @@ export default function Header() {
             <Image
               src="https://asys-solar-renewable-energy-solutions.ai.studio/logo.svg"
               alt="ASYS Insta Power logo"
-              width={56}
-              height={56}
-              className="h-14 w-14 shrink-0"
+              width={64}
+              height={64}
+              className="h-16 w-16 shrink-0"
               unoptimized
             />
           </Link>
@@ -150,7 +150,7 @@ export default function Header() {
       </div>
 
       {open && (
-        <div className="fixed inset-0 top-[85px] z-40 overflow-y-auto bg-primary xl:hidden">
+        <div className="fixed inset-0 top-[93px] z-40 overflow-y-auto bg-primary xl:hidden">
           <div className="mx-auto flex max-w-xl flex-col gap-1 px-4 py-6">
             {NAV_ITEMS.map((item) => (
               <React.Fragment key={item.label}>

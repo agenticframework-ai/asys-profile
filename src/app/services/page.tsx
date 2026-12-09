@@ -5,7 +5,7 @@ import ServicesSection from '@/app/components/ServicesSection';
 export const metadata: Metadata = {
   title: 'Solar Services | ASYS Insta Power',
   description:
-    'Explore ASYS solar EPC, installation and commissioning, operation and maintenance, and project consultancy services.',
+    'Explore ASYS Solar PV solutions, battery energy storage systems (BESS), and integrated clean-energy services for residential, commercial, and industrial needs.',
 };
 
 export default function ServicesPage() {

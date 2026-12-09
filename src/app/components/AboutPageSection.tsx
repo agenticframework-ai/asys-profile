@@ -6,7 +6,6 @@ import SolarShowcase from './SolarShowcase';
 
 const WHY_CARDS = [
   {
-    column: 'left',
     icon: 'BoltIcon',
     title: 'Comprehensive Engineering Solutions',
     description:
@@ -16,7 +15,6 @@ const WHY_CARDS = [
     tone: 'navy',
   },
   {
-    column: 'right',
     icon: 'ShieldCheckIcon',
     title: 'Commitment to Quality & Excellence',
     description:
@@ -27,7 +25,6 @@ const WHY_CARDS = [
     tone: 'blue',
   },
   {
-    column: 'left',
     icon: 'UserGroupIcon',
     title: 'Customer-Centric Approach',
     description:
@@ -38,7 +35,6 @@ const WHY_CARDS = [
     tone: 'light',
   },
   {
-    column: 'left',
     icon: 'FlagIcon',
     title: 'Our Mission',
     description:
@@ -49,7 +45,6 @@ const WHY_CARDS = [
     tone: 'light',
   },
   {
-    column: 'right',
     icon: 'EyeIcon',
     title: 'Our Vision',
     description:
@@ -75,21 +70,21 @@ function WhyCard({ card, delay }: { card: WhyCardData; delay: number }) {
   return (
     <Reveal delay={delay}>
       <article
-        className={`group flex h-full items-center gap-4 rounded-2xl border p-4 shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg md:gap-5 md:p-5 ${surfaceClass}`}
+        className={`group flex w-full flex-col overflow-hidden rounded-2xl border p-4 shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg md:p-5 ${surfaceClass}`}
       >
-        <div className="relative h-20 w-28 shrink-0 overflow-hidden rounded-lg border border-white/25 md:h-24 md:w-36">
+        <div className="relative h-48 w-full shrink-0 overflow-hidden rounded-lg border border-white/25 md:h-56">
           <AppImage
             src={card.image}
             alt={card.imageAlt}
             fill
-            sizes="(max-width: 768px) 112px, 144px"
+            sizes="(max-width: 768px) 100vw, 50vw"
             className="object-cover transition-transform duration-500 group-hover:scale-105"
           />
           <span className="absolute right-2 top-2 flex h-7 w-7 items-center justify-center rounded-md bg-primary/90 text-white">
             <Icon name={card.icon} size={16} />
           </span>
         </div>
-        <div className="min-w-0">
+        <div className="min-w-0 pt-4">
           <h3
             className={`text-sm font-extrabold leading-snug sm:text-base ${
               isLight ? 'text-primary' : 'text-white'
@@ -148,7 +143,7 @@ export default function AboutPageSection() {
         <section className="mt-16 md:mt-20" aria-labelledby="why-asys-heading">
           <Reveal>
             <div className="mx-auto max-w-3xl text-center">
-              <p className="font-mono-label text-xs text-solar">Why choose ASYS?</p>
+              <p className="font-mono-label text-center text-xs text-solar">Why choose ASYS?</p>
               <h2
                 id="why-asys-heading"
                 className="text-display-md mt-4 font-extrabold text-primary"
@@ -157,17 +152,10 @@ export default function AboutPageSection() {
               </h2>
             </div>
           </Reveal>
-          <div className="mt-8 grid items-start gap-5 md:grid-cols-2 md:gap-6">
-            <div className="flex flex-col gap-5">
-              {WHY_CARDS.filter((card) => card.column === 'left').map((card, index) => (
-                <WhyCard key={card.title} card={card} delay={index * 90} />
-              ))}
-            </div>
-            <div className="flex flex-col gap-5 md:pt-16">
-              {WHY_CARDS.filter((card) => card.column === 'right').map((card, index) => (
-                <WhyCard key={card.title} card={card} delay={100 + index * 90} />
-              ))}
-            </div>
+          <div className="mt-8 grid items-start gap-5 sm:grid-cols-2 md:gap-6 lg:grid-cols-3 xl:grid-cols-5">
+            {WHY_CARDS.map((card, index) => (
+              <WhyCard key={card.title} card={card} delay={index * 90} />
+            ))}
           </div>
         </section>
       </div>
